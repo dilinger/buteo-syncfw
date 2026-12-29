@@ -12,8 +12,8 @@ PRE_TARGETDEPS += htmldocs
 QMAKE_EXTRA_TARGETS = htmldocs
 
 # work around newer qmake versions not able to install wildcard names
-install_docs.path = /usr/share/doc/
-install_docs.extra = cp -r $$PWD/html $(INSTALL_ROOT)$$install_docs.path/buteo-syncfw-doc
+install_docs.path = /usr/share/doc/buteo-syncfw
+install_docs.extra = cp -r $$PWD/html $(INSTALL_ROOT)$$install_docs.path/html
 install_docs.depends = htmldocs
 
 INSTALLS += install_docs
